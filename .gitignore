@@ -5,3 +5,8 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Source video clips (fichiers lourds — ne pas versionner)
+public/*.mp4
+public/*.mov
+public/*.avi
